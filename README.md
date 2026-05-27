@@ -34,8 +34,6 @@ It is a field record of applied AI systems design in a production business envir
 
 - [`case-study.md`](./case-study.md) — full system narrative and architecture breakdown  
 - `/diagrams` — editable architecture diagrams  
-- `/notes` — constraints, failures, and design reflections  
-- `/images` — exported system visuals  
 
 ---
 
